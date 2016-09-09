@@ -17,4 +17,4 @@ Generally speaking, you will be expected to get peer feedback before you publish
 As you and your fellow web developers gain familiarity with this mission, you will also be making decisions as to which tags are the most essential. For instance, in your web development experience, what might be the top 10 tags that anyone and everyone should know. This is a list that will not be provided to you. You and your classmates will need to get this figured out. I found an example where someone has listed the "...only need 10 HTML Tags", which you can read here: [Top Ten HTML tags](http://www.99lime.com/_bak/topics/you-only-need-10-tags/).
 
 ###The Terra Incognita###
-These will be 3-5 tags that are relatively unknown or underutilized, but are worth paying attention to. An example to consider is the FontAwesome suite of icons and image tags. You can find more out here:FontAwesome
+These will be 3-5 tags that are relatively unknown or underutilized, but are worth paying attention to. An example to consider is the FontAwesome suite of icons and image tags. You can find more out here:[FontAwesome](http://fontawesome.io/)
