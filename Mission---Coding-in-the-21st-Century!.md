@@ -1,5 +1,5 @@
-This is an exploration and application of HTML Tags, CSS and Javascript which we will be studying over the next several weeks. This assignment is preparation for our midterm exam for this class. By completing this mission, you will be well prepared for the midterm. In the next several weeks, you will be collaborating with members of your class and team to create an integrated and interactive web site which demonstrates your knowledge, skills and expertise regarding HTML tags, CSS and Javascript. There will be three elements of this mission. The first of which will be described here, while the other two will be encountered in the near future. 
-## Element 1##
+This is an exploration and application of HTML Tags, CSS and Javascript which we will be studying over the next several weeks. This assignment is preparation for our midterm exam for this class. By completing this mission, you will be well prepared for the midterm. In the next several weeks, you will be collaborating with members of your class and team to create an integrated and interactive web site which demonstrates your knowledge, skills and expertise regarding HTML tags, CSS and Javascript. There will be several stages of this mission. The first of which will be described here, while the other two will be encountered in the near future. 
+## Stage 1##
 You will be assigned five HTML tags for which you will conduct research and prepare and develop 5 web pages, one for each assigned tag. The tags will be randomly assigned from the following list:[100 Tags](http://webdesignfromscratch.com/html-css/html-tags/). Once you are assigned your five tags, you and members of the class will need to determine 7-10 categories into which you will organize your tags. As an example, a tag category might be "Lists", and the associated tags for this might be "ol", "ul", "li", "dl". Each student who has one of the aforementioned tags would be working in the subgroup "Lists". There will be a folder called "Lists" and there will be an index into which information for each of the tags is included. That gets us to another important component of this project. 
 
 ### Tag Template###
@@ -18,3 +18,7 @@ As you and your fellow web developers gain familiarity with this mission, you wi
 
 ###The Terra Incognita###
 These will be 3-5 tags that are relatively unknown or underutilized, but are worth paying attention to. An example to consider is the FontAwesome suite of icons and image tags. You can find more out here:[FontAwesome](http://fontawesome.io/)
+###Stage 2###
+Once you and peers have completed the first stage of web development, you will now enter stage 2 of this mission. Stage 2 will involve CSS additions.
+###Stage 3###
+Once you have completed the second stage of the mission, you will enter stage 3. Stage 3 will involve Javascript implementations.
